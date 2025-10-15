@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Amazon.com. Spend less. Smile more.",
+  "Type": "App",
+  "Id": "ZV9IIAarUUqu9ce-dFgpvA",
+  "Reference": "atXm_QpP-0uLWMyaeeavtQ/ZV9IIAarUUqu9ce-dFgpvA",
+  "Created": "2025-10-01T04:20:10.2067657Z",
+  "Updated": "2025-10-01T04:20:10.2067657Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

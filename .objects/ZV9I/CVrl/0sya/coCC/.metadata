@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Go",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "coCCPDR-hUGgxnBLF2uoaQ",
+  "Reference": "atXm_QpP-0uLWMyaeeavtQ/coCCPDR-hUGgxnBLF2uoaQ",
+  "ParentRef": "atXm_QpP-0uLWMyaeeavtQ/0syaxv2oY0y01qkxNNP68w",
+  "Created": "2025-10-01T06:13:07.3579371Z",
+  "Updated": "2025-10-01T06:13:07.3579371Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
