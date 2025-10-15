@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Amazon.com. Spend less. Smile more.",
+  "Type": "Screen",
+  "Id": "0syaxv2oY0y01qkxNNP68w",
+  "Reference": "atXm_QpP-0uLWMyaeeavtQ/0syaxv2oY0y01qkxNNP68w",
+  "ParentRef": "atXm_QpP-0uLWMyaeeavtQ/CVrlO8UXiUixNIOgjWErgw",
+  "Created": "2025-10-01T04:20:10.38733Z",
+  "Updated": "2025-10-01T04:20:10.38733Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
